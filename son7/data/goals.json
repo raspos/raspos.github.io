@@ -1,9 +1,9 @@
 {
  "meta": {
-  "as_of": "2026-11-15",
-  "as_of_note": "한국시간 2026-11-15 기준. 302호골(10-15 오스틴전) 이후 LAFC 4경기와 대표팀 사우디아라비아전(11-13)에 모두 출전했으나 득점 없음. 마지막 반영 경기: 사우디아라비아전.",
+  "as_of": "2026-11-29",
+  "as_of_note": "한국시간 2026-11-29 기준. 마지막 반영 경기: LAFC 대 세인트루이스 시티 SC(MLS 플레이오프 1라운드, TM 표기일 11-29). 11월 13·17일 대표팀 경기와 그 사이 LAFC 정규시즌 경기는 무득점.",
   "scope": "프로 1군 클럽 공식 경기(리그·리그 플레이오프·국내 컵·대륙 클럽대회) + 대한민국 남자 A대표팀 A매치",
-  "total": 302,
+  "total": 304,
   "excluded": [
    {
     "team": "Hamburger SV II",
@@ -48,9 +48,9 @@
   ],
   "excluded_total": 27,
   "levels": {
-   "single": 4,
+   "single": 5,
    "match": 23,
-   "goal": 275
+   "goal": 276
   },
   "generated": "2026-10-15",
   "understat": {
@@ -64,9 +64,9 @@
    "checked": "2026-10-16"
   },
   "youtube": {
-   "matches_total": 238,
-   "matches_found": 177,
-   "goals_covered": 227,
+   "matches_total": 239,
+   "matches_found": 178,
+   "goals_covered": 229,
    "checked": "2026-10-17",
    "rule": "화이트리스트에 있는 구단·리그·대회·연맹·중계권사 공식 채널만. 제목에 양 팀 이름이 있고, 제목의 스코어(팀 순서 일치)·날짜, 또는 업로드 시점이 경기와 맞아야 채택"
   },
@@ -16524,6 +16524,108 @@
     "url": "https://www.youtube.com/watch?v=IVPf-d94LAw"
    },
    "goal_clip": null
+  },
+  {
+   "date": "2026-11-29",
+   "season": "2026",
+   "team": "lafc",
+   "competition": "mls-playoffs",
+   "competition_name": "MLS Cup Playoffs",
+   "competition_group": "league-playoffs",
+   "stage": "First Round",
+   "opponent": "St. Louis CITY SC",
+   "venue": "home",
+   "team_score": 4,
+   "opponent_score": 1,
+   "decided_on_penalties": false,
+   "result_raw": "4:1",
+   "tm_match_id": "5139199",
+   "espn_event_id": "401933726",
+   "espn_league": "usa.1",
+   "kickoff_utc": "2026-11-29T01:30Z",
+   "wikipedia_intl_no": null,
+   "tm_url": "https://www.transfermarkt.com/spielbericht/index/spielbericht/5139199",
+   "espn_url": "https://www.espn.com/soccer/match/_/gameId/401933726",
+   "intl_goal_no": null,
+   "understat": null,
+   "highlight": {
+    "video_id": "AGvyIZf9xlg",
+    "title": "LAFC vs. St. Louis CITY SC | MATCH HIGHLIGHTS | SONNY BRACE",
+    "channel": "LAFC",
+    "channel_kind": "team",
+    "basis": "curated",
+    "url": "https://www.youtube.com/watch?v=AGvyIZf9xlg"
+   },
+   "goal_clip": null,
+   "espn_status": "confirmed",
+   "minute": "7",
+   "score_after_goal": [
+    1,
+    0
+   ],
+   "method": "open_play",
+   "method_source": "transfermarkt",
+   "body_part": "left",
+   "body_part_source": "espn",
+   "goal_type_raw": "Counter attack goal",
+   "assist": "Denis Bouanga",
+   "assist_espn": "Denis Bouanga",
+   "notes": [],
+   "id": "G303",
+   "verification_level": "goal",
+   "career_goal_no": 303
+  },
+  {
+   "date": "2026-11-29",
+   "season": "2026",
+   "team": "lafc",
+   "competition": "mls-playoffs",
+   "competition_name": "MLS Cup Playoffs",
+   "competition_group": "league-playoffs",
+   "stage": "First Round",
+   "opponent": "St. Louis CITY SC",
+   "venue": "home",
+   "team_score": 4,
+   "opponent_score": 1,
+   "decided_on_penalties": false,
+   "result_raw": "4:1",
+   "tm_match_id": "5139199",
+   "espn_event_id": "401933726",
+   "espn_league": "usa.1",
+   "kickoff_utc": "2026-11-29T01:30Z",
+   "wikipedia_intl_no": null,
+   "tm_url": "https://www.transfermarkt.com/spielbericht/index/spielbericht/5139199",
+   "espn_url": "https://www.espn.com/soccer/match/_/gameId/401933726",
+   "intl_goal_no": null,
+   "understat": null,
+   "highlight": {
+    "video_id": "AGvyIZf9xlg",
+    "title": "LAFC vs. St. Louis CITY SC | MATCH HIGHLIGHTS | SONNY BRACE",
+    "channel": "LAFC",
+    "channel_kind": "team",
+    "basis": "curated",
+    "url": "https://www.youtube.com/watch?v=AGvyIZf9xlg"
+   },
+   "goal_clip": null,
+   "espn_status": "confirmed",
+   "minute": "22",
+   "score_after_goal": [
+    3,
+    0
+   ],
+   "method": "open_play",
+   "method_source": "espn",
+   "body_part": "left",
+   "body_part_source": "espn",
+   "goal_type_raw": null,
+   "assist": null,
+   "assist_espn": null,
+   "notes": [
+    "Transfermarkt 골 목록에 아직 없음(ESPN 경기 기록 기준)"
+   ],
+   "id": "G304",
+   "verification_level": "single",
+   "career_goal_no": 304
   }
  ]
 }

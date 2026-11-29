@@ -234,7 +234,7 @@ const COMP={'bundesliga':'분데스리가','dfb-pokal':'DFB-포칼','premier-lea
 const GROUP={'league':'리그','league-playoffs':'리그 플레이오프','domestic-cup':'국내 컵','continental':'대륙 클럽대회','intl-tournament':'A매치 본선','intl-qualifier':'A매치 예선','intl-friendly':'A매치 친선'};
 const METH={open_play:'필드골',penalty:'페널티킥',direct_free_kick:'직접 프리킥',direct_corner:'직접 코너킥'};
 const BODY={left:'왼발',right:'오른발',head:'머리'};
-const LVL={goal:['골 단위','Transfermarkt와 ESPN 득점 이벤트가 경기·득점자·시간(±1분)까지 일치'],match:['경기 단위','두 번째 출처가 경기와 득점은 확인하지만 득점 시간은 대조하지 못함'],single:['단일 출처','Transfermarkt에서만 확인됨(ESPN에서 경기를 찾지 못함)']};
+const LVL={goal:['골 단위','Transfermarkt와 ESPN 득점 이벤트가 경기·득점자·시간(±1분)까지 일치'],match:['경기 단위','두 번째 출처가 경기와 득점은 확인하지만 득점 시간은 대조하지 못함'],single:['단일 출처','한 출처에서만 확인됨(Transfermarkt 또는 ESPN)']};
 const SIT={OpenPlay:'오픈플레이',FromCorner:'코너킥 이후',SetPiece:'세트피스',Penalty:'페널티킥',DirectFreekick:'직접 프리킥'};
 const LVLC={goal:'#d7ff5f',match:'#8b8e82',single:'#ffb37a'};
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
